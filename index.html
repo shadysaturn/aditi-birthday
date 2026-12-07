@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADITI.exe — Birthday Chaos</title>
+<style>
+:root{--pink:#ff5ca8;--yellow:#ffe66d;--ink:#24152f;--cream:#fff8f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;overflow-x:hidden}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;background:radial-gradient(circle at 15% 20%,#ffe66d 0 8%,transparent 9%),radial-gradient(circle at 85% 30%,#ffc3df 0 10%,transparent 11%),linear-gradient(135deg,#fff0f7,#fff9d9)}
+.sticker{position:absolute;font-size:clamp(2rem,7vw,5rem);animation:float 3s ease-in-out infinite}.s1{top:9%;left:8%}.s2{right:8%;top:17%;animation-delay:.7s}.s3{bottom:10%;left:12%;animation-delay:1.2s}.s4{bottom:13%;right:12%;animation-delay:.4s}
+@keyframes float{50%{transform:translateY(-16px) rotate(12deg)}}
+.panel{max-width:760px;background:#ffffffd9;border:3px solid var(--ink);border-radius:30px;padding:clamp(24px,6vw,54px);box-shadow:10px 10px 0 var(--ink);position:relative}
+.eyebrow{font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#a52d70}
+h1{font-size:clamp(3.1rem,12vw,7rem);line-height:.9;margin:15px 0;color:var(--pink);text-shadow:4px 4px 0 var(--ink);-webkit-text-stroke:1px var(--ink)}
+.sub{font-size:clamp(1rem,3vw,1.3rem);line-height:1.5}
+button{border:3px solid var(--ink);background:var(--yellow);color:var(--ink);padding:14px 22px;border-radius:999px;font-size:1rem;font-weight:900;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:.15s}
+button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+section{padding:76px 18px;display:grid;place-items:center}.content{max-width:760px;width:100%;text-align:center}
+h2{font-size:clamp(2rem,7vw,3.8rem);margin:0 0 20px}
+.card{background:white;border:3px solid var(--ink);border-radius:24px;padding:24px;margin:16px 0;box-shadow:7px 7px 0 #ffc3df;text-align:left;font-size:1.08rem;line-height:1.65}
+.pills{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:24px 0}
+.pill{background:#d9f7e8;border:2px solid var(--ink);border-radius:99px;padding:9px 14px;font-weight:800}
+#surprise{display:none}.big{font-size:clamp(2.5rem,9vw,5rem);color:var(--pink);font-weight:1000}
+footer{text-align:center;padding:35px 18px;background:var(--ink);color:white}
+.confetti{position:fixed;top:-20px;z-index:9;pointer-events:none;animation:fall 3.4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:.2}}
+.small{font-size:.9rem;opacity:.8}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="sticker s1">🎀</span><span class="sticker s2">🧁</span><span class="sticker s3">💅</span><span class="sticker s4">🪩</span>
+  <div class="panel">
+    <div class="eyebrow">⚠️ highly unserious birthday alert ⚠️</div>
+    <h1>ADITI<br>DAY!</h1>
+    <p class="sub">The calendar has confirmed it: today the universe revolves around one certified drama queen. (Terms & conditions apply.)</p>
+    <button onclick="startParty()">UNLEASH THE CHAOS ✨</button>
+    <p class="small">Tap at your own risk. May contain excessive pyaar.</p>
+  </div>
+</header>
+<section>
+ <div class="content">
+  <h2>Breaking news 🗞️</h2>
+  <div class="card"><b>LOCAL LEGEND SPOTTED:</b> Aditi has successfully completed another trip around the sun without getting permanently banned from existence. Scientists are confused. Friends are proud. The world remains slightly less peaceful.</div>
+  <div class="pills"><span class="pill">Certified yapper 🗣️</span><span class="pill">Chaos coordinator 🌀</span><span class="pill">Mood: unpredictable 🎭</span></div>
+ </div>
+</section>
+<section style="background:#fff0f7">
+ <div class="content">
+  <h2>Okay, jokes aside… 🫶</h2>
+  <div class="card">Aditi, tu kabhi-kabhi itni random hoti hai ki Google bhi tujhe search karne se pehle break le. 😂 But honestly, teri presence matters. Teri bak-bak, tera muh-phat hona, aur woh chhoti-chhoti conversations — sab apni jagah special hain.<br><br>Hamesha khush reh, apne dreams ke peeche ja, aur life mein jitni bhi achhi cheezein deserve karti hai, sab milein. Aur haan, zyada attitude mat dikhana… birthday hai, maafi nahi mili hai. 😭❤️</div>
+  <p class="sub"><b>— from your officially appointed troublemaker</b></p>
+ </div>
+</section>
+<section>
+ <div class="content">
+  <h2>One last thing… 🎁</h2>
+  <p class="sub">You have unlocked a highly confidential birthday surprise.</p>
+  <button onclick="document.getElementById('surprise').style.display='block';confetti()">OPEN YOUR GIFT 🎁</button>
+  <div id="surprise" class="card" style="text-align:center;margin-top:28px">
+   <div class="big">HAPPY BIRTHDAY! 💖</div>
+   <p>Stay weird. Stay wonderful. Never stop being you.</p>
+   <div style="font-size:3rem">🎂🎉🫂</div>
+  </div>
+ </div>
+</section>
+<footer><p>Made with 73% bakwaas, 27% emotions, and 100% good wishes.</p><p class="small">ADITI.exe has been updated successfully. No bugs fixed. 😌</p></footer>
+<script>
+function confetti(){const emojis=['🎉','💖','✨','🎀','⭐','🧁'];for(let i=0;i<65;i++){let e=document.createElement('span');e.className='confetti';e.textContent=emojis[Math.floor(Math.random()*emojis.length)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(18+Math.random()*22)+'px';e.style.animationDuration=(2+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4500)}}
+function startParty(){confetti();document.querySelector('section').scrollIntoView({behavior:'smooth'})}
+</script>
+</body></html>
